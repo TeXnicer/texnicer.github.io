@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <title>TeXnicer</title>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <h1>TeXnicers Debian Seiten</h1>
+    <h2>Bootpartition voll</h2>
+    <p>
+      30.11.2026
+      Oh wie hasse ich das: Man möchte updaten, alles läuft. Nur die Bootpartition ist wieder voll. Vor drei-vier Versionen (Bullseye oder so) eingerichtet und irgendwie war das nicht gut geplant. Jetzt ist die Bootpartition jedesmal voll.
+      <ul>
+        <li><code>$uname -a</code>  feststellen welcher Kernel gerade läuft (lassen! – am besten eine Version davor auch noch)</li>
+        <li><code>$dkpg -l linux-image*</code> zeigt die liste aller (auf boot?!) installierten kernel</li>
+        <li><code>#apt purge linux-image-[GENAUE BEZEICHNUNG, NICHT DEN AKTIVEN!]</code> schafft Platz für neue Kernel</li>
+        <li>Ein Reboot könnte den neusten aktivieren.</li>
+      </ul>  
+        
+    </p>
+   </body>
+  
+</html>
